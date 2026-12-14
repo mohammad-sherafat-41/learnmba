@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دپارتمان برنامه‌ریزی استراتژیک 3D | آکادمی MBA</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="cyber-grid"></div>
+
+    <!-- نوار وضعیت فرماندهی و مدیریت ذخیره خودکار -->
+    <header class="hud-bar">
+        <div class="hud-left">
+            <a href="../../index.html" class="back-mba-btn" title="بازگشت به داشبورد اصلی MBA">🏛️ داشبورد MBA</a>
+            <div class="hud-title">🧭 آزمایشگاه جامع برنامه‌ریزی استراتژیک 3D</div>
+        </div>
+        <div class="stats">
+            <span class="save-indicator" id="save-status">💾 ذخیره خودکار فعال</span>
+            <button class="hud-btn" id="export-json-btn" type="button" title="خروجی پشتیبان JSON">📥 خروجی داده</button>
+            <button class="hud-btn danger" id="reset-all-btn" type="button" title="بازنشانی کل داده‌ها">🗑️ بازنشانی</button>
+            <button class="hud-btn" id="sound-btn" type="button">🔊 صدا</button>
+        </div>
+    </header>
+
+    <!-- نوار ناوبری بخش‌های مختلف برنامه‌ریزی استراتژیک (۷ بخش کامل) -->
+    <nav class="module-tabs" id="module-tabs" aria-label="بخش‌های برنامه‌ریزی استراتژیک">
+        <button class="tab-btn active" data-tab="simulator">🎮 ۱. شبیه‌ساز ماجراجویانه 3D</button>
+        <button class="tab-btn" data-tab="environment">🌍 ۲. تحلیل محیط (PESTEL & Porter)</button>
+        <button class="tab-btn" data-tab="swot">⚖️ ۳. ماتریس SWOT و TOWS</button>
+        <button class="tab-btn" data-tab="positioning">💎 ۴. موقعیت‌یابی و اقیانوس آبی</button>
+        <button class="tab-btn" data-tab="statement">📜 ۵. منشور و بیانیه استراتژیک</button>
+        <button class="tab-btn" data-tab="portfolio">📊 ۶. ماتریس پرتفوی (BCG & Ansoff)</button>
+        <button class="tab-btn" data-tab="execution">🎯 ۷. نقشه استراتژی و اجرا (BSC)</button>
+    </nav>
+
+    <!-- صحنه سه‌بعدی اصلی که محتوای هر بخش را نمایش می‌دهد -->
+    <main class="stage-3d" id="stage">
+        <section class="command-deck" id="workspace-container">
+            <!-- رندر پویا توسط app.js و tools.js -->
+        </section>
+    </main>
+
+    <!-- ماژول‌های اسکریپت -->
+    <script src="assets/js/audio.js"></script>
+    <script src="assets/js/storage.js"></script>
+    <script src="assets/js/scenarios.js"></script>
+    <script src="assets/js/tools.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
